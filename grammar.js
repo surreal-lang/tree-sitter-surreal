@@ -342,7 +342,7 @@ module.exports = grammar({
       prec(
         9,
         seq(
-          field("path", $.type_identifier),
+          field("path", choice($.identifier, $.type_identifier)),
           "::",
           field("name", choice($.identifier, $.type_identifier))
         )

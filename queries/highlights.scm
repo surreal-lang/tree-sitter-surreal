@@ -182,6 +182,9 @@
 (path_expression
   path: (type_identifier) @type)
 
+(path_expression
+  path: (identifier) @module)
+
 ; Comments
 (line_comment) @comment
 (block_comment) @comment
