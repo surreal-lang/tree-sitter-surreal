@@ -37,6 +37,10 @@
             "named": true
           },
           {
+            "type": "ffi_expression",
+            "named": true
+          },
+          {
             "type": "field_expression",
             "named": true
           },
@@ -209,6 +213,10 @@
             "named": true
           },
           {
+            "type": "ffi_expression",
+            "named": true
+          },
+          {
             "type": "field_expression",
             "named": true
           },
@@ -359,6 +367,10 @@
             "named": true
           },
           {
+            "type": "ffi_expression",
+            "named": true
+          },
+          {
             "type": "field_expression",
             "named": true
           },
@@ -470,6 +482,10 @@
           },
           {
             "type": "call_expression",
+            "named": true
+          },
+          {
+            "type": "ffi_expression",
             "named": true
           },
           {
@@ -661,6 +677,10 @@
             "named": true
           },
           {
+            "type": "ffi_expression",
+            "named": true
+          },
+          {
             "type": "field_expression",
             "named": true
           },
@@ -792,6 +812,10 @@
         },
         {
           "type": "expression_statement",
+          "named": true
+        },
+        {
+          "type": "ffi_expression",
           "named": true
         },
         {
@@ -928,6 +952,10 @@
             "named": true
           },
           {
+            "type": "ffi_expression",
+            "named": true
+          },
+          {
             "type": "field_expression",
             "named": true
           },
@@ -1040,6 +1068,10 @@
         },
         {
           "type": "call_expression",
+          "named": true
+        },
+        {
+          "type": "ffi_expression",
           "named": true
         },
         {
@@ -1322,6 +1354,10 @@
           "named": true
         },
         {
+          "type": "ffi_expression",
+          "named": true
+        },
+        {
           "type": "field_expression",
           "named": true
         },
@@ -1409,6 +1445,32 @@
     }
   },
   {
+    "type": "ffi_expression",
+    "named": true,
+    "fields": {
+      "function": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "identifier",
+            "named": true
+          }
+        ]
+      },
+      "module": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "identifier",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
     "type": "field_expression",
     "named": true,
     "fields": {
@@ -1448,6 +1510,10 @@
           },
           {
             "type": "call_expression",
+            "named": true
+          },
+          {
+            "type": "ffi_expression",
             "named": true
           },
           {
@@ -1578,6 +1644,10 @@
           },
           {
             "type": "call_expression",
+            "named": true
+          },
+          {
+            "type": "ffi_expression",
             "named": true
           },
           {
@@ -1906,6 +1976,10 @@
             "named": true
           },
           {
+            "type": "ffi_expression",
+            "named": true
+          },
+          {
             "type": "field_expression",
             "named": true
           },
@@ -2062,6 +2136,10 @@
             "named": true
           },
           {
+            "type": "ffi_expression",
+            "named": true
+          },
+          {
             "type": "field_expression",
             "named": true
           },
@@ -2173,6 +2251,10 @@
           },
           {
             "type": "call_expression",
+            "named": true
+          },
+          {
+            "type": "ffi_expression",
             "named": true
           },
           {
@@ -2377,6 +2459,10 @@
           },
           {
             "type": "call_expression",
+            "named": true
+          },
+          {
+            "type": "ffi_expression",
             "named": true
           },
           {
@@ -2627,6 +2713,10 @@
           "named": true
         },
         {
+          "type": "ffi_expression",
+          "named": true
+        },
+        {
           "type": "field_expression",
           "named": true
         },
@@ -2840,6 +2930,10 @@
             "named": true
           },
           {
+            "type": "ffi_expression",
+            "named": true
+          },
+          {
             "type": "field_expression",
             "named": true
           },
@@ -2951,6 +3045,10 @@
           },
           {
             "type": "call_expression",
+            "named": true
+          },
+          {
+            "type": "ffi_expression",
             "named": true
           },
           {
@@ -3132,6 +3230,10 @@
             "named": true
           },
           {
+            "type": "ffi_expression",
+            "named": true
+          },
+          {
             "type": "field_expression",
             "named": true
           },
@@ -3272,6 +3374,10 @@
             "named": true
           },
           {
+            "type": "ffi_expression",
+            "named": true
+          },
+          {
             "type": "field_expression",
             "named": true
           },
@@ -3384,6 +3490,10 @@
         },
         {
           "type": "call_expression",
+          "named": true
+        },
+        {
+          "type": "ffi_expression",
           "named": true
         },
         {
@@ -3701,6 +3811,10 @@
           "named": true
         },
         {
+          "type": "ffi_expression",
+          "named": true
+        },
+        {
           "type": "field_expression",
           "named": true
         },
@@ -3854,6 +3968,10 @@
             "named": true
           },
           {
+            "type": "ffi_expression",
+            "named": true
+          },
+          {
             "type": "field_expression",
             "named": true
           },
@@ -3965,6 +4083,10 @@
           },
           {
             "type": "call_expression",
+            "named": true
+          },
+          {
+            "type": "ffi_expression",
             "named": true
           },
           {
@@ -4093,6 +4215,10 @@
           "named": true
         },
         {
+          "type": "ffi_expression",
+          "named": true
+        },
+        {
           "type": "field_expression",
           "named": true
         },
@@ -4213,6 +4339,10 @@
         },
         {
           "type": "call_expression",
+          "named": true
+        },
+        {
+          "type": "ffi_expression",
           "named": true
         },
         {
@@ -4392,6 +4522,10 @@
             "named": true
           },
           {
+            "type": "ffi_expression",
+            "named": true
+          },
+          {
             "type": "field_expression",
             "named": true
           },
@@ -4503,6 +4637,10 @@
           },
           {
             "type": "call_expression",
+            "named": true
+          },
+          {
+            "type": "ffi_expression",
             "named": true
           },
           {
@@ -4686,6 +4824,10 @@
         },
         {
           "type": "call_expression",
+          "named": true
+        },
+        {
+          "type": "ffi_expression",
           "named": true
         },
         {
@@ -5073,6 +5215,10 @@
           "named": true
         },
         {
+          "type": "ffi_expression",
+          "named": true
+        },
+        {
           "type": "field_expression",
           "named": true
         },
@@ -5313,6 +5459,10 @@
           },
           {
             "type": "call_expression",
+            "named": true
+          },
+          {
+            "type": "ffi_expression",
             "named": true
           },
           {
@@ -5699,11 +5849,11 @@
   },
   {
     "type": "integer",
-    "named": true
+    "named": false
   },
   {
     "type": "integer",
-    "named": false
+    "named": true
   },
   {
     "type": "let",

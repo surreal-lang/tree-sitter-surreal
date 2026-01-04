@@ -185,6 +185,11 @@
 (path_expression
   path: (identifier) @module)
 
+; FFI expressions (calling Erlang/Elixir)
+(ffi_expression
+  module: (identifier) @module
+  function: (identifier) @function.call)
+
 ; Comments
 (line_comment) @comment
 (block_comment) @comment

@@ -228,6 +228,7 @@ module.exports = grammar({
         $.list_expression,
         $.struct_expression,
         $.path_expression,
+        $.ffi_expression,
         $.spawn_expression,
         $.send_expression,
         $.receive_expression,
@@ -345,6 +346,18 @@ module.exports = grammar({
           field("path", choice($.identifier, $.type_identifier)),
           "::",
           field("name", choice($.identifier, $.type_identifier))
+        )
+      ),
+
+    // FFI call expression: `:module::function` for calling Erlang/Elixir
+    ffi_expression: ($) =>
+      prec(
+        9,
+        seq(
+          ":",
+          field("module", $.identifier),
+          "::",
+          field("function", $.identifier)
         )
       ),
 
