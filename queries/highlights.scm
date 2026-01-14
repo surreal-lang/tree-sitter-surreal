@@ -157,6 +157,10 @@
 (field_initializer
   name: (identifier) @property)
 
+; Map entries - identifier keys become properties
+(map_entry
+  key: (identifier) @property)
+
 (field_pattern
   name: (identifier) @property)
 

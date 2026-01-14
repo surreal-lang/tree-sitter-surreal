@@ -10,6 +10,7 @@ module.exports = grammar({
     [$.tuple_pattern, $.unit],
     [$.tuple_expression, $.unit],
     [$.tuple_expression, $.parenthesized_expression],
+    [$.map_expression, $.block],
   ],
 
   rules: {
@@ -227,6 +228,7 @@ module.exports = grammar({
         $.tuple_expression,
         $.list_expression,
         $.struct_expression,
+        $.map_expression,
         $.path_expression,
         $.ffi_expression,
         $.spawn_expression,
@@ -338,6 +340,29 @@ module.exports = grammar({
 
     field_initializer: ($) =>
       seq(field("name", $.identifier), ":", field("value", $._expression)),
+
+    // Map expression: { key: value } or { key => value }
+    // Supports:
+    //   { atom: value }       - identifier becomes atom key
+    //   { "string": value }   - string key with colon
+    //   { expr => value }     - any expression with fat arrow
+    map_expression: ($) =>
+      prec.dynamic(2, seq(
+        "{",
+        commaSep($.map_entry),
+        optional(","),
+        "}"
+      )),
+
+    map_entry: ($) =>
+      choice(
+        // Shorthand: identifier becomes atom key
+        seq(field("key", $.identifier), ":", field("value", $._expression)),
+        // String key with colon
+        seq(field("key", $.string), ":", field("value", $._expression)),
+        // Fat arrow: any expression as key
+        seq(field("key", $._expression), "=>", field("value", $._expression))
+      ),
 
     path_expression: ($) =>
       prec(
