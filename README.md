@@ -1,6 +1,6 @@
-# tree-sitter-dream
+# tree-sitter-surreal
 
-Tree-sitter grammar for the Dream language - a Rust-like syntax with Erlang/BEAM concurrency semantics.
+Tree-sitter grammar for the Surreal language - a Rust-like syntax with Erlang/BEAM concurrency semantics.
 
 ## Features
 
@@ -21,7 +21,7 @@ npx tree-sitter generate
 ## Testing the Parser
 
 ```bash
-npx tree-sitter parse path/to/file.dream
+npx tree-sitter parse path/to/file.surreal
 ```
 
 ## Neovim Setup
@@ -37,22 +37,22 @@ Add this to your Neovim config:
 ```lua
 local parser_config = require("nvim-treesitter.parsers").get_parser_configs()
 
-parser_config.dream = {
+parser_config.surreal = {
   install_info = {
-    url = "https://github.com/scrogson/tree-sitter-dream",
+    url = "https://github.com/scrogson/tree-sitter-surreal",
     files = { "src/parser.c" },
     generate_requires_npm = true,
   },
-  filetype = "dream",
+  filetype = "surreal",
 }
 ```
 
 ### 3. Set up filetype detection
 
-Create `~/.config/nvim/ftdetect/dream.vim`:
+Create `~/.config/nvim/ftdetect/surreal.vim`:
 
 ```vim
-au BufRead,BufNewFile *.dream set filetype=dream
+au BufRead,BufNewFile *.surreal set filetype=surreal
 ```
 
 Or in Lua:
@@ -60,7 +60,7 @@ Or in Lua:
 ```lua
 vim.filetype.add({
   extension = {
-    dream = "dream",
+    surreal = "surreal",
   },
 })
 ```
@@ -68,8 +68,8 @@ vim.filetype.add({
 ### 4. Copy query files
 
 ```bash
-mkdir -p ~/.config/nvim/queries/dream
-cp queries/*.scm ~/.config/nvim/queries/dream/
+mkdir -p ~/.config/nvim/queries/surreal
+cp queries/*.scm ~/.config/nvim/queries/surreal/
 ```
 
 ### 5. Install the parser
@@ -77,12 +77,12 @@ cp queries/*.scm ~/.config/nvim/queries/dream/
 In Neovim:
 
 ```vim
-:TSInstall dream
+:TSInstall surreal
 ```
 
 ### 6. Verify
 
-Open a `.dream` file and run:
+Open a `.surreal` file and run:
 
 ```vim
 :InspectTree

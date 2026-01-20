@@ -2,7 +2,7 @@
 // @ts-check
 
 module.exports = grammar({
-  name: "dream",
+  name: "surreal",
 
   extras: ($) => [/\s/, $.line_comment, $.block_comment],
 

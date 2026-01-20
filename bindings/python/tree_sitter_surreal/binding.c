@@ -2,10 +2,10 @@
 
 typedef struct TSLanguage TSLanguage;
 
-TSLanguage *tree_sitter_dream(void);
+TSLanguage *tree_sitter_surreal(void);
 
 static PyObject* _binding_language(PyObject *self, PyObject *args) {
-    return PyLong_FromVoidPtr(tree_sitter_dream());
+    return PyLong_FromVoidPtr(tree_sitter_surreal());
 }
 
 static PyMethodDef methods[] = {

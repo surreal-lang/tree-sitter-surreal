@@ -1,4 +1,4 @@
-module github.com/scrogson/tree-sitter-dream
+module github.com/scrogson/tree-sitter-surreal
 
 go 1.22
 

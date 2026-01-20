@@ -2,13 +2,13 @@
 import PackageDescription
 
 let package = Package(
-    name: "TreeSitterToybeam",
+    name: "TreeSitterSurreal",
     products: [
-        .library(name: "TreeSitterToybeam", targets: ["TreeSitterToybeam"]),
+        .library(name: "TreeSitterSurreal", targets: ["TreeSitterSurreal"]),
     ],
     dependencies: [],
     targets: [
-        .target(name: "TreeSitterToybeam",
+        .target(name: "TreeSitterSurreal",
                 path: ".",
                 exclude: [
                     "Cargo.toml",

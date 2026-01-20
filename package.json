@@ -1,17 +1,17 @@
 {
-  "name": "tree-sitter-dream",
+  "name": "tree-sitter-surreal",
   "version": "0.1.0",
-  "description": "Tree-sitter grammar for the Dream language",
+  "description": "Tree-sitter grammar for the Surreal language",
   "main": "bindings/node",
   "types": "bindings/node",
   "repository": {
     "type": "git",
-    "url": "https://github.com/scrogson/tree-sitter-dream"
+    "url": "https://github.com/scrogson/tree-sitter-surreal"
   },
   "keywords": [
     "tree-sitter",
     "parser",
-    "dream",
+    "surreal",
     "beam"
   ],
   "files": [
@@ -49,9 +49,9 @@
   },
   "tree-sitter": [
     {
-      "scope": "source.dream",
+      "scope": "source.surreal",
       "file-types": [
-        "dream"
+        "surreal"
       ],
       "highlights": "queries/highlights.scm"
     }
