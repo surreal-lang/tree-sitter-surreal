@@ -1,10 +1,5 @@
 [
   {
-    "type": "atom",
-    "named": true,
-    "fields": {}
-  },
-  {
     "type": "binary_expression",
     "named": true,
     "fields": {
@@ -1967,11 +1962,6 @@
         }
       ]
     }
-  },
-  {
-    "type": "identifier",
-    "named": true,
-    "fields": {}
   },
   {
     "type": "if_expression",
@@ -5127,6 +5117,7 @@
   {
     "type": "source_file",
     "named": true,
+    "root": true,
     "fields": {},
     "children": {
       "multiple": true,
@@ -6178,6 +6169,10 @@
   },
   {
     "type": "atom",
+    "named": true
+  },
+  {
+    "type": "atom",
     "named": false
   },
   {
@@ -6225,6 +6220,10 @@
     "named": false
   },
   {
+    "type": "identifier",
+    "named": true
+  },
+  {
     "type": "if",
     "named": false
   },
@@ -6238,11 +6237,11 @@
   },
   {
     "type": "integer",
-    "named": false
+    "named": true
   },
   {
     "type": "integer",
-    "named": true
+    "named": false
   },
   {
     "type": "let",

@@ -504,7 +504,7 @@ module.exports = grammar({
 
     escape_sequence: ($) => /\\./,
 
-    atom: ($) => seq(":", /[a-z_][a-z0-9_]*/),
+    atom: ($) => token(seq(":", /[a-z_][a-z0-9_]*/)),
 
     boolean: ($) => choice("true", "false"),
 
